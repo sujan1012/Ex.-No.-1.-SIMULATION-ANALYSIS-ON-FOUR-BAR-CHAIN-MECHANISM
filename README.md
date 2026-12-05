@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
 
-## DATE: 1-12-2026
+## DATE: 5-12-2026
 
 ## AIM:
 To determine the velocity of the slider crank mechanism given, the input is crank (ω2), thereby to find swing angle of connecting rod and minimum bore diameter required for a given I/r ratio (crank and connecting rod) and find the angular velocity of coupler link (ω3)
